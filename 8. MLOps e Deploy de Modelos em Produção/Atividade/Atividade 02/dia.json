@@ -1,0 +1,28 @@
+{
+  "horas": [
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 0, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.7, "atemp": 0.6515, "hum": 0.61, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 1, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.7, "atemp": 0.6515, "hum": 0.61, "windspeed": 0.0},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 2, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.68, "atemp": 0.6364, "hum": 0.65, "windspeed": 0.0},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 3, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.66, "atemp": 0.6212, "hum": 0.74, "windspeed": 0.1045},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 4, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.64, "atemp": 0.5758, "hum": 0.83, "windspeed": 0.1045},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 5, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.64, "atemp": 0.5909, "hum": 0.78, "windspeed": 0.1045},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 6, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.64, "atemp": 0.5909, "hum": 0.78, "windspeed": 0.1045},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 7, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.66, "atemp": 0.6212, "hum": 0.69, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 8, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.7, "atemp": 0.6515, "hum": 0.65, "windspeed": 0.2836},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 9, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.72, "atemp": 0.6818, "hum": 0.62, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 10, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.72, "atemp": 0.6818, "hum": 0.62, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 11, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.74, "atemp": 0.6818, "hum": 0.58, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 12, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.74, "atemp": 0.6818, "hum": 0.55, "windspeed": 0.2239},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 13, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.78, "atemp": 0.7121, "hum": 0.49, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 14, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 2, "temp": 0.76, "atemp": 0.697, "hum": 0.52, "windspeed": 0.2985},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 15, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.76, "atemp": 0.697, "hum": 0.52, "windspeed": 0.2537},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 16, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.76, "atemp": 0.6818, "hum": 0.48, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 17, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.74, "atemp": 0.6818, "hum": 0.55, "windspeed": 0.2836},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 18, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.74, "atemp": 0.6667, "hum": 0.51, "windspeed": 0.2239},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 19, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.7, "atemp": 0.6515, "hum": 0.61, "windspeed": 0.1343},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 20, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.7, "atemp": 0.6515, "hum": 0.61, "windspeed": 0.1343},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 21, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.7, "atemp": 0.6515, "hum": 0.61, "windspeed": 0.194},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 22, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.7, "atemp": 0.6515, "hum": 0.61, "windspeed": 0.1642},
+    {"season": 3, "yr": 1, "mnth": 8, "hr": 23, "holiday": 0, "weekday": 3, "workingday": 1, "weathersit": 1, "temp": 0.68, "atemp": 0.6364, "hum": 0.65, "windspeed": 0.1045}
+  ]
+}
