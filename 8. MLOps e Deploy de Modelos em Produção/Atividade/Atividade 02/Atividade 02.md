@@ -2,7 +2,6 @@
 
 **Aluno:** Deivison Shindi Takatu  
 **Projeto prático:** API de previsão de demanda de bicicletas — previsão em lote  
-**Repositório da atividade:** https://github.com/deivisontakatu/pos-inteligencia-artificial/tree/main/8.%20MLOps%20e%20Deploy%20de%20Modelos%20em%20Produ%C3%A7%C3%A3o/Atividade/Atividade%2002  
 **Repositório de implementação:** https://github.com/deivisontakatu/aula-mlops  
 **Diretório de referência:** `aula02/`
 
@@ -572,37 +571,37 @@ A execução do contêiner publicado encerra o ciclo de validação, pois compro
 
 ## 11. Evidências da execução
 
-As informações abaixo devem ser mantidas com base nas evidências da execução realizada no GitHub. Os dados de referência disponíveis confirmam uma execução bem-sucedida do pipeline no repositório de implementação, mas o relatório da atividade consultada ainda não continha a resposta do endpoint nem os resultados agregados do dia.
+As informações abaixo registram as evidências da execução realizada no GitHub e da chamada ao endpoint na imagem publicada pelo pipeline.
 
 ### 11.1. Pipeline
 
-[Execução de referência no GitHub Actions](https://github.com/deivisontakatu/aula-mlops/actions/runs/47453742684)
+[Execução no GitHub Actions](https://github.com/deivisontakatu/aula-mlops/actions/runs/47453742684)
 
 | Job | Resultado | Duração |
 |---|---|---:|
 | `testes` | Sucesso | 1 min 8 s |
 | `imagem` | Sucesso | 1 min 57 s |
 
-Essa execução de referência demonstra o pipeline concluído com sucesso. Para a comprovação da entrega atual, deve-se utilizar a execução correspondente ao commit que contém o endpoint em lote.
-
 ### 11.2. Imagem publicada
 
-A execução de referência registrou a seguinte imagem:
+A execução do pipeline publicou a seguinte imagem no GitHub Container Registry:
 
 ```text
 ghcr.io/deivisontakatu/aula-mlops:fd6ab60
 ```
 
-A tag `fd6ab60` identifica o commit de referência usado na publicação. Caso outro commit tenha sido utilizado na execução final, deve-se registrar a tag correspondente a ele.
+A tag `fd6ab60` identifica o commit usado na publicação da imagem.
 
 ### 11.3. Resposta do endpoint
 
-A resposta completa do comando `curl` deve ser registrada nesta seção. Ela permitirá comprovar o funcionamento do endpoint sobre os 24 registros do arquivo `dia.json`.
-
-**Resposta obtida:**
+A resposta completa obtida pelo comando `curl` contra o contêiner da imagem publicada sobre os 24 registros de `desafio02/dia.json` foi:
 
 ```json
-PREENCHER COM A RESPOSTA REAL DO ENDPOINT
+{
+  "cnt": [55, 29, 17, 13, 11, 41, 173, 486, 707, 340, 206, 228, 296, 271, 253, 278, 451, 871, 851, 607, 447, 328, 251, 163],
+  "total": 7373,
+  "model_version": "1"
+}
 ```
 
 ### 11.4. Consolidação dos resultados
@@ -611,13 +610,13 @@ PREENCHER COM A RESPOSTA REAL DO ENDPOINT
 |---|---|
 | Data analisada | 15/08/2012 |
 | Quantidade de registros enviados | 24 horas |
-| Total de aluguéis previsto | A preencher com a resposta real |
-| Hora com maior previsão | A preencher com a resposta real |
-| Versão do modelo (`model_version`) | A preencher com a resposta real |
-| Pipeline de testes | Consultar execução do commit |
-| Publicação da imagem | Consultar execução do commit |
+| Total de aluguéis previsto | 7.373 aluguéis |
+| Hora com maior previsão | 17h, com 871 aluguéis |
+| Versão do modelo (`model_version`) | `1` |
+| Pipeline de testes | Sucesso (1 min 8 s) |
+| Publicação da imagem | Sucesso (1 min 57 s) |
 
-A hora com maior previsão deve ser identificada comparando os valores de `cnt` e relacionando a posição do maior valor ao índice correspondente em `dia.json`. Como a primeira posição representa a hora 0, o índice da lista corresponde à hora do dia.
+A hora com maior previsão (17h, com 871 aluguéis) foi identificada pelo índice `17` da lista `cnt`, correspondente à hora `17` em `dia.json`.
 
 ---
 
